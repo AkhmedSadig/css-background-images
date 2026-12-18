@@ -1,0 +1,14 @@
+body{
+    background: #e4f2fd;
+}
+.text{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.tree-bg{
+    width: 100%;
+    background: #fef1c5 url('agac.png') center / 20%;
+}
+ /* background: #ffffff url("img_tree.png") no-repeat right top; */
